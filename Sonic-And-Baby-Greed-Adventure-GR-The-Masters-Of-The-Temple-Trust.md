@@ -5,6 +5,7 @@ Sonic game, SEGA, RATED E FOR EVERYONE, and 5 more
 Sonic And Baby Greed Adventure GR The Masters Of The Temple Trust
 EDIT
  
+![](https://vignette.wikia.nocookie.net/sonic-and-baby-greed-zone-of-time-3-of-projects/images/6/6c/Sonic_And_Baby_Greed_Adventures_Gr.png/revision/latest?cb=20190711132641)
 COMMENTS (5)
  
 SHARE
