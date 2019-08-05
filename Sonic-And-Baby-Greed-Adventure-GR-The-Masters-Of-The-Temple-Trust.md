@@ -1,3 +1,4 @@
+For Go Here > https://sonic-and-baby-greed-zone-of-time-3-of-projects.fandom.com/wiki/Sonic_And_Baby_Greed_Adventure_GR_The_Masters_Of_The_Temple_Trust
 
 in:
 Sonic game, SEGA, RATED E FOR EVERYONE, and 5 more
